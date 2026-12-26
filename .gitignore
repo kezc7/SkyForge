@@ -1,0 +1,11 @@
+build/
+releases/
+joj_audit/
+demo_run/
+*.zip
+*.exe
+*.pdb
+*.obj
+*.lib
+*.ilk
+*.tmp
